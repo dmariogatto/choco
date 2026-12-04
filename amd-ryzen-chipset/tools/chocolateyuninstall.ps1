@@ -11,7 +11,7 @@ else {
     $installerFilePath = "$toolsDir\$installerFileName"
     $unzipDir = "$toolsDir\amd_chipset_drivers"
 
-    $checksum = '57ed1aa9ac842d8ad0064fced2524e9aab66c5ba74ed90c0135b34f53278ac7f'
+    $checksum = '0283908061c66544757e3d395ab6be1a4509def6529bd28ddbe79430d5dfee65'
 
     $downloadFilePath = $installerFilePath
     if (!(Test-Path $downloadFilePath)) {
